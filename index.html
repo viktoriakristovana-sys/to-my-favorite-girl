@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To my favorite girl</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&display=swap');
+
+* { box-sizing:border-box; }
+
+body {
+ margin:0;
+ min-height:100vh;
+ background:#211515;
+ color:#ead9c5;
+ font-family:'Cormorant Garamond',serif;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ padding:25px 16px;
+}
+
+.page {
+ width:100%;
+ max-width:440px;
+ min-height:650px;
+ border:1px solid #79504b;
+ padding:28px 22px;
+ text-align:center;
+ background:
+ radial-gradient(ellipse at top,#57302f 0%,transparent 65%),
+ linear-gradient(145deg,#352020,#1d1313);
+ position:relative;
+ overflow:hidden;
+}
+
+.small {
+ letter-spacing:4px;
+ text-transform:uppercase;
+ font-size:10px;
+ color:#c49b86;
+ margin-top:22px;
+}
+
+.rose {
+ font-size:43px;
+ margin:35px 0 15px;
+}
+
+h1 {
+ font-family:'Great Vibes',cursive;
+ font-size:49px;
+ font-weight:400;
+ line-height:1.2;
+ color:#e7c9b2;
+ margin:15px 0;
+}
+
+.subtitle {
+ font-size:17px;
+ font-style:italic;
+ color:#c7a99a;
+ margin-bottom:40px;
+}
+
+.line {
+ width:75px;
+ height:1px;
+ background:#a87968;
+ margin:25px auto;
+}
+
+.envelope {
+ border:1px solid #a87968;
+ padding:24px 12px;
+ margin:30px 0;
+ background:#402827;
+}
+
+.envelope .symbol {
+ font-size:55px;
+}
+
+.envelope p {
+ font-size:17px;
+ font-style:italic;
+}
+
+button {
+ background:transparent;
+ border:1px solid #c59b83;
+ color:#ead9c5;
+ padding:13px 27px;
+ font-family:inherit;
+ font-size:17px;
+ cursor:pointer;
+ transition:.3s;
+}
+
+button:active {
+ background:#80514a;
+}
+
+.letter {
+ display:none;
+ text-align:left;
+ background:#e9d8bd;
+ color:#49302a;
+ padding:27px 22px;
+ margin-top:25px;
+ line-height:1.7;
+ font-size:18px;
+ animation:appear 1s ease;
+}
+
+.letter h2 {
+ font-family:'Great Vibes',cursive;
+ text-align:center;
+ font-size:37px;
+ font-weight:400;
+}
+
+.letter p { margin:15px 0; }
+
+.signature {
+ text-align:right;
+ font-style:italic;
+ margin-top:25px;
+}
+
+.bottom {
+ color:#a98778;
+ font-size:13px;
+ font-style:italic;
+ margin-top:35px;
+}
+
+@keyframes appear {
+ from {opacity:0;transform:translateY(12px);}
+ to {opacity:1;transform:translateY(0);}
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+<div class="small">a little world made for you</div>
+
+<div class="rose">🥀</div>
+
+<h1>To my favorite girl</h1>
+
+<div class="subtitle">
+a letter written with tenderness
+</div>
+
+<div class="line"></div>
+
+<div class="envelope">
+<div class="symbol">✉</div>
+<p>a little letter is waiting for you...</p>
+<button onclick="openLetter()">Open my letter</button>
+</div>
+
+<section class="letter" id="letter">
+<h2>My dearest Nika,</h2>
+
+<p>
+сегодня весь этот маленький мир посвящён тебе.
+</p>
+
+<p>
+я хочу пожелать тебе как можно больше
+счастливых дней, спокойствия в душе,
+тепла и людей, рядом с которыми
+можно быть собой.
+</p>
+
+<p>
+ты научила меня замечать нежность
+в самых маленьких вещах.
+я благодарна тебе за всё хорошее,
+что ты принесла в мою жизнь.
+</p>
+
+<p>
+мне хочется, чтобы ты чаще улыбалась,
+чувствовала себя любимой и никогда
+не забывала, насколько ты особенна.
+</p>
+
+<p>
+пусть впереди тебя ждёт много прекрасного.
+пусть сбывается даже то, о чём ты
+пока боишься мечтать.
+</p>
+
+<p class="signature">
+с нежностью,<br>
+твой маленький мир ♡
+</p>
+</section>
+
+<div class="bottom">
+made with love, just for you ♡
+</div>
+
+</main>
+
+<script>
+function openLetter() {
+ document.getElementById('letter').style.display='block';
+ document.querySelector('.envelope').style.display='none';
+}
+</script>
+</body>
+</html>
+}
